@@ -2,5 +2,5 @@
 
 A small repository for learning GitHub workflows.
 
-This project demostrates how to use Git and GitHub for version control.
+This project demonstrates how to use Git and GitHub for version control.
 
